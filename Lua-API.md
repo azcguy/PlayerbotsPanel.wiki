@@ -1,6 +1,10 @@
 # Useful links
 https://wotlk.evowow.com/?currencies
 
+https://warcraft.wiki.gg/wiki/BagID
+
+https://warcraft.wiki.gg/wiki/InventorySlotID
+
 # Bot Object
 ```lua 
 bot.name = "Bot"
