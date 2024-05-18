@@ -76,21 +76,25 @@ bot.bags = {
 		count = 0 -- how many items inside
 		max = 16  -- how many items it fits
 		link = nil -- default bag no link
-		1 = {
-			count = 0 -- item count i.e. 10 arrows
-			link  = "|cffffffff|Hitem:38:0:0:0:0:0:0:0:1|h[Recruit's Shirt]|h|r" -- item link
+		contents = {
+			{
+				count = 0 -- item count i.e. 10 arrows
+				link  = "|cffffffff|Hitem:38:0:0:0:0:0:0:0:1|h[Recruit's Shirt]|h|r" -- item link
+			},
+			{} -- and so on
 		}
-		2 = {} -- and so on
 	}
 	2 = {
 		count = 0 -- how many items inside
 		max = 20
 		link = "|cff1eff00|Hitem:41599:0:0:0:0:0:0:0:0\124h[Frostweave Bag]\124h\124r" -- link of the bag itself
-		1 = {
-			count = 0 -- item count i.e. 10 arrows
-			link  = "|cffffffff|Hitem:38:0:0:0:0:0:0:0:1|h[Recruit's Shirt]|h|r" -- item link
+		contents = {
+			{
+				count = 0 -- item count i.e. 10 arrows
+				link  = "|cffffffff|Hitem:38:0:0:0:0:0:0:0:1|h[Recruit's Shirt]|h|r" -- item link
+			},
+			{} -- and so on
 		}
-		2 = {} -- and so on
 	} -- and so on
 }
 bot.bank = { -- same as bags but for bank, 7 bags max
