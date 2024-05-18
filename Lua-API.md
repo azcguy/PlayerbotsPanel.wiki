@@ -14,37 +14,38 @@ bot.class = "PALADIN" -- filename
 bot.level = 1 -- int
 bot.expLeft = 0.0 -- pct exp left to advance level, float 0.0-1.0
 bot.talents = {
-	dualSpecUnlocked = false 
-	activeSpec = 1 -- int 1-2
-	primary = {
-		specTree = 1 -- index of the "primary talent tab" i.e. Balance
-		tabs = {
-			1 = {
-				points = 0 -- points invested 
-			},
-			2 = {
-				points = 0 
-			},
-			3 = {
-				points = 0 
-			}
-		}	
-	}
-	secondary = {
-		specTree = 1 -- index of the "primary talent tab" i.e. Balance
-		tabs = {
-			1 = {
-				points = 0 -- points invested 
-			},
-			2 = {
-				points = 0 
-			},
-			3 = {
-				points = 0 
-			}
-		}
-	}
-
+    dualSpecUnlocked = false,
+    activeSpec = 1, -- int 1-2
+    specs = {
+        { -- spec 1
+            primary = 1, -- index of the "primary talent tab" i.e. Balance
+            tabs = {
+                {
+                    points = 0 -- points invested 
+                },
+                {
+                    points = 0 
+                },
+                {
+                    points = 0 
+                }
+            }	
+        },
+        { -- spec 2
+            primary = 1,
+            tabs = {
+                {
+                    points = 0 -- points invested 
+                },
+                {
+                    points = 0 
+                },
+                {
+                    points = 0 
+                }
+            }
+        }
+    }
 }
 bot.currency = {
 	copper = 0,
