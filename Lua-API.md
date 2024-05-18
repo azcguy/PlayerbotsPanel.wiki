@@ -17,36 +17,30 @@ bot.talents = {
 	dualSpecUnlocked = false 
 	activeSpec = 1 -- int 1-2
 	primary = {
-		name = "Arms" -- display name selected from talent tab with most points
+		specTree = 1 -- index of the "primary talent tab" i.e. Balance
 		tabs = {
 			1 = {
-				name = "Arms"
 				points = 0 -- points invested 
 			},
 			2 = {
-				name = "Fury"
-				points = 0 -- points invested 
+				points = 0 
 			},
 			3 = {
-				name = "Protection"
-				points = 0 -- points invested 
+				points = 0 
 			}
 		}	
 	}
 	secondary = {
-		name = "Protection" -- display name selected from talent tab with most points
+		specTree = 1 -- index of the "primary talent tab" i.e. Balance
 		tabs = {
 			1 = {
-				name = "Arms"
 				points = 0 -- points invested 
 			},
 			2 = {
-				name = "Fury"
-				points = 0 -- points invested 
+				points = 0 
 			},
 			3 = {
-				name = "Protection"
-				points = 0 -- points invested 
+				points = 0 
 			}
 		}
 	}
