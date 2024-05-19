@@ -6,42 +6,46 @@ https://warcraft.wiki.gg/wiki/BagID
 https://warcraft.wiki.gg/wiki/InventorySlotID
 
 # Bot Object
+
+The `{ LEVEL_CHANGED }` mark which callback is invoked when the value changes (due to query or report)
+
+
 ```lua 
-bot.name = "Bot"
-bot.selected = false -- internal addon state should probably be removed from data
+bot.name = "Bot" 
 bot.race = "HUMAN" -- filename
 bot.class = "PALADIN" -- filename
-bot.level = 1 -- int
-bot.expLeft = 0.0 -- pct exp left to advance level, float 0.0-1.0
+bot.level = 1 -- { LEVEL_CHANGED } int 
+bot.expLeft = 0.0 -- { EXPERIENCE_CHANGED } pct exp left to advance level, float 0.0-1.0 
+bot.zone = "Unknown" --  { ZONE_CHANGED } last known bot zone
 bot.talents = {
-    dualSpecUnlocked = false,
-    activeSpec = 1, -- int 1-2
+    dualSpecUnlocked = false, -- { SPEC_DATA_CHANGED }
+    activeSpec = 1, -- int 1-2 -- { SPEC_DATA_CHANGED }
     specs = {
         { -- spec 1
-            primary = 1, -- index of the "primary talent tab" i.e. Balance
+            primary = 1, -- { SPEC_DATA_CHANGED } index of the "primary talent tab" i.e. Balance 
             tabs = {
                 {
-                    points = 0 -- points invested 
+                    points = 0 -- { SPEC_DATA_CHANGED } points invested 
                 },
                 {
-                    points = 0 
+                    points = 0 -- { SPEC_DATA_CHANGED }
                 },
                 {
-                    points = 0 
+                    points = 0 -- { SPEC_DATA_CHANGED }
                 }
             }	
         },
         { -- spec 2
-            primary = 1,
+            primary = 1,-- { SPEC_DATA_CHANGED }
             tabs = {
                 {
-                    points = 0 -- points invested 
+                    points = 0 -- { SPEC_DATA_CHANGED } points invested 
                 },
                 {
-                    points = 0 
+                    points = 0 -- { SPEC_DATA_CHANGED }
                 },
                 {
-                    points = 0 
+                    points = 0 -- { SPEC_DATA_CHANGED }
                 }
             }
         }
@@ -62,8 +66,8 @@ bot.items = { -- currently equipped gear by slotId
 	{}, -- 2
 	{}, -- 3
 	{
-		count = 1,
-		link = "|cffffffff|Hitem:38:0:0:0:0:0:0:0:1|h[Recruit's Shirt]|h|r",
+		count = 1, -- { EQUIP_SLOT_CHANGED }
+		link = "|cffffffff|Hitem:38:0:0:0:0:0:0:0:1|h[Recruit's Shirt]|h|r", -- { EQUIP_SLOT_CHANGED }
 	}, -- and so on until slot 19
 }
 bot.bags = {
