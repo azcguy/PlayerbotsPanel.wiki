@@ -7,6 +7,7 @@ https://warcraft.wiki.gg/wiki/InventorySlotID
 
 Actual 3.3.5 
 WOW API https://web.archive.org/web/20100105205926/http://wowprogramming.com/docs/api_categories
+
 WOW Events https://web.archive.org/web/20100515175758/http://wowprogramming.com/docs/events
 
 # Bot Object
