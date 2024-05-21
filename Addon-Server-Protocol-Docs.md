@@ -141,7 +141,7 @@ payload > any payload that matches the initial query subtype
 
 `QUERY_OPCODE.FINAL` `f` can carry a payload (optional) and indicates that this is the last message of the query
 
-example > `q:p:001:i:0:15:15:[Moonberry Juice]`
+example > `q:f:001:i:0:15:15:[Moonberry Juice]`
 
 ## Query subtypes
 
