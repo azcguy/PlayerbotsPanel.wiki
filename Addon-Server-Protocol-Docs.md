@@ -169,7 +169,7 @@ payload > `equipSlotId`:`itemCount`:`itemLink`
 
 example response > `q:p:001:b:1:20:[Frostweave Bag]`
 
-**Special Case** 
+**Multistep** 
 
 Step 1 : Send equipped bag data. Only equipped bags are sent (1-4), excluding bag0 (backpack)
 
