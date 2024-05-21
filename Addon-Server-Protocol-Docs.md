@@ -143,6 +143,16 @@ payload > any payload that matches the initial query subtype
 
 example > `q:f:001:i:0:15:15:[Moonberry Juice]`
 
+### Query Errors
+
+If the opcode is a number between 0-9 it indicates an error.
+
+0-5 are reserved for general error, that will be added later.
+
+6-9 are for query specific errors and can carry an error message as payload.
+
+example > `q:6:003:"Bank is not accessible from this zone"` (imaginary example)
+
 ## Query subtypes
 
 ***
