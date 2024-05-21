@@ -167,7 +167,7 @@ payload > `equipSlotId`:`itemCount`:`itemLink`
 
 `QUERY_TYPE.INVENTORY` `i` items in bags, empty slots are not sent
 
-example response > `q:p:001:b:1:20:18:[Frostweave Bag]`
+example response > `q:p:001:b:1:20:[Frostweave Bag]`
 
 **Special Case** This query first sends equipped bag data, then sends items in the bags
 
@@ -175,7 +175,7 @@ first payload argument is specific to this query:
 
 `b` this is a bag
 
-bag payload > `b`:`bagSlotNum (1-4)`:`amountItemSlots`:`freeItemSlots`:`bagItemLink`
+bag payload > `b`:`bagSlotNum (1-4)`:`amountItemSlots`:`bagItemLink`
 
 `i` this is an item
 
