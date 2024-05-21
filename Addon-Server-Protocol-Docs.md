@@ -173,15 +173,9 @@ example response > `q:p:001:b:1:20:[Frostweave Bag]`
 
 Step 1 : Send equipped bag data. Only equipped bags are sent (1-4), excluding bag0 (backpack)
 
-Step 2 : Send items in bags, including bag0 
-
-first payload argument is specific to this query:
-
-`b` this is a bag
-
 bag payload > `b`:`bagSlotNum (1-4)`:`amountItemSlots`:`bagItemLink`
 
-`i` this is an item
+Step 2 : Send items in bags, including bag0 
 
 item payload > `i`:`bagSlotNum(which bag item is in)`:`containerSlotId (which slot the item is inside the bag)`:`itemCount`:`itemLink`
 
