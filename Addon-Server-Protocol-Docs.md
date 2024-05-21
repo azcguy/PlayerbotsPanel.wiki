@@ -169,7 +169,11 @@ payload > `equipSlotId`:`itemCount`:`itemLink`
 
 example response > `q:p:001:b:1:20:[Frostweave Bag]`
 
-**Special Case** This query first sends equipped bag data, then sends items in the bags. Only equipped bags are sent (1-4), excluding bag0 (backpack)
+**Special Case** 
+
+Step 1 : Send equipped bag data. Only equipped bags are sent (1-4), excluding bag0 (backpack)
+
+Step 2 : Send items in bags, including bag0 
 
 first payload argument is specific to this query:
 
