@@ -101,7 +101,42 @@ payload > `slotId`:`count`:`itemLink`
 
 ***
 
-`REPORT_TYPE.INVENTORY` `i` WIP
+`REPORT_TYPE.INVENTORY` `i` single inventory item added/moved/removed, or a bag added/removed/moved
+
+*On bag change*
+
+1. If the bag changed, generate bag report
+
+2. If bag changed, report all the contents of this bag
+
+example > 
+
+```lua
+-- Moved a bag from slot 2 to slot 1
+r:i:000:b:2:~
+r:i:000:b:1:[Frostweave Bag]
+r:i:000:i:5:[Worn Mail]
+-- ... contents of the bag, skip empty slots
+```
+
+payload bag > `b`:`bagSlotID`:`bag link`
+
+*On Item Change*
+
+If a bag didn't change, only report items that were updated.
+
+This includes: 
+
+- Item moved
+- Item added
+- Item removed
+- Item count changed
+- Item enchanted
+- Item gemmed
+
+example > `r:i:000:i:-1:5:10:[Fine Aged Cheddar]`
+
+payload > `i`:`bagSlotId`:`containerSlotId (which slot in the bag the item is in)`:`itemCount`:`itemLink`
 
 ***
 
