@@ -8,6 +8,9 @@ This page documents the concepts and message formats used by the protocol.
 
 `Bot` always refers to a bot that has a master.
 
+In some cases, like itemlinks the string of the itemlink can be null to indicate that item was unequipped, or removed from a bag, etc.
+A null link is `~` char , example `q:g:001:~`
+
 ## Why
 
 This protocol allows to completely bypass numerous issues that plaque WOW Lua API, most notably the distance/zone restrictions,
