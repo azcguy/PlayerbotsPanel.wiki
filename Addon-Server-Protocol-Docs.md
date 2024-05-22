@@ -113,13 +113,13 @@ example >
 
 ```lua
 -- Moved a bag from slot 2 to slot 1
-r:i:000:b:2:~
-r:i:000:b:1:[Frostweave Bag]
-r:i:000:i:5:[Worn Mail]
+r:i:000:b:2:0:~
+r:i:000:b:1:20:[Frostweave Bag]
+r:i:000:i:1:12:1:[Worn Mail]
 -- ... contents of the bag, skip empty slots
 ```
 
-payload bag > `b`:`bagSlotID`:`bag link`
+payload bag > `b`:`bagSlotID`:`bagSlotCount`:`bag link`
 
 *On Item Change*
 
