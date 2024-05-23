@@ -251,15 +251,68 @@ item payload > `i`:`bagSlotNum(which bag item is in)`:`containerSlotId (which sl
 
 # Commands
 
+Most commands are grouped logically, and use subtypes to route to specific command.
 
 ***
 
-`COMMAND.EQUIP_ITEM` `e` Equip an item with item link
+`COMMAND.ITEM` `i` Commands related to items
 
-example > `c:e:000:[Gladius]`
+`e` - equip
+`u` - unequip
+`U` - use
+`t` - use on target
+`d` - destroy
+`s` - sell
+`j` - sell junk
+`b` - buy
+
+`e` - equip an item 
+
+example > `c:i:000:e:[Gladius]`
 
 payload > `itemLink`
 
+`u` - unequip an item 
+
+example > `c:i:000:u:[Gladius]`
+
+payload > `itemLink`
+
+`U` - use item 
+
+example > `c:i:000:U:[Alterac Swiss]`
+
+payload > `itemLink`
+
+`t` - use item on another item
+
+example > `c:i:000:t:[Solid Sharpening Stone]:[Gladius]`
+
+payload > `itemLink`:`itemLink`
+
+`d` - destroy item
+
+example > `c:i:000:d:[Gladius]`
+
+payload > `itemLink`
+
+`s` - sell item
+
+example > `c:i:000:s:[Gladius]`
+
+payload > `itemLink`
+
+`j` - sell junk items
+
+example > `c:i:000:j:`
+
+payload > `none`
+
+`b` - buy item
+
+example > `c:i:000:b:[Gladius]`
+
+payload > `itemLink`
 
 ***
 
