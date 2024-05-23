@@ -257,14 +257,16 @@ Most commands are grouped logically, and use subtypes to route to specific comma
 
 `COMMAND.ITEM` `i` Commands related to items
 
-`e` - equip
-`u` - unequip
-`U` - use
-`t` - use on target
-`d` - destroy
-`s` - sell
-`j` - sell junk
-`b` - buy
+*Subtypes*
+
+- `e` - equip
+- `u` - unequip
+- `U` - use
+- `t` - use on target
+- `d` - destroy
+- `s` - sell
+- `j` - sell junk
+- `b` - buy
 
 `e` - equip an item 
 
