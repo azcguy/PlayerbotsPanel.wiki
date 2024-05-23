@@ -252,5 +252,17 @@ item payload > `i`:`bagSlotNum(which bag item is in)`:`containerSlotId (which sl
 # Commands
 
 
+***
+
+`COMMAND.EQUIP_ITEM` `e` Equip an item with item link
+
+example > `c:e:000:[Gladius]`
+
+payload > `itemLink`
+
+
+***
+
+
 WIP
 
