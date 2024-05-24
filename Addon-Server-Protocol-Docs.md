@@ -103,6 +103,8 @@ payload > `slotId`:`count`:`itemLink`
 
 `REPORT_TYPE.INVENTORY` `i` single inventory item added/moved/removed, or a bag added/removed/moved
 
+All bags included (-2) to 11
+
 *On bag change*
 
 1. If the bag changed, generate bag report
@@ -123,7 +125,7 @@ payload bag > `b`:`bagSlotID`:`bagSlotCount`:`bag link`
 
 *On Item Change*
 
-If a bag didn't change, only report items that were updated.
+If item changed report it.
 
 This includes: 
 
@@ -134,6 +136,7 @@ This includes:
 - Item enchanted
 - Item gemmed
 
+example > `r:i:000:i:0:16:10:[Fine Aged Cheddar]`  move item from bagpack to bank space
 example > `r:i:000:i:-1:5:10:[Fine Aged Cheddar]`
 
 payload > `i`:`bagSlotId`:`containerSlotId (which slot in the bag the item is in)`:`itemCount`:`itemLink`
@@ -205,7 +208,7 @@ payload > `classFileName`:`level`:`dualSpectUnlocked (0/1)`:`activeSpec (1/2)`:`
 
 ***
 
-`QUERY_TYPE.GEAR` `g` only what is equipped
+`QUERY_TYPE.GEAR` `g` Send all items that are currently equipped
 
 example response > `q:p:001:9:1:[Light Mail Bracers]` 
 
@@ -219,11 +222,15 @@ example response > `q:p:001:b:1:20:[Frostweave Bag]`
 
 **Multistep** 
 
-Step 1 : Send equipped bag data. Only equipped bags are sent (1-4), excluding bag0 (backpack)
+Step 1 : Send equipped bag data. Only equippable bags are sent (1-11)
+
+Includes bank bags.
 
 bag payload > `b`:`bagSlotNum (1-4)`:`amountItemSlots`:`bagItemLink`
 
-Step 2 : Send items in bags, including bag0 
+Step 2 : Send items in bags (-2) to 11
+
+Includes -2 keychain, -1 bank space, 0 backpack
 
 item payload > `i`:`bagSlotNum(which bag item is in)`:`containerSlotId (which slot the item is inside the bag)`:`itemCount`:`itemLink`
 
