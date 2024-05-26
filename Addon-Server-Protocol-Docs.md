@@ -97,7 +97,23 @@ payload > `slotId`:`count`:`itemLink`
 
 ***
 
-`REPORT_TYPE.CURRENCY` `c` WIP currency changed
+`REPORT_TYPE.CURRENCY` `c` currency changed
+
+*Subtypes*
+
+- Money `g`
+
+example > `q:p:001:g:721:56:82`
+
+payload > `subtype g/c`:`gold amount`:`silver amount`:`copper amount`
+
+Other currencies `c`
+
+example > `q:p:001:c:43308:100`
+
+payload > `subtype g/c`:`currency itemId`:`currency amount`
+
+*43308* is itemId of Honor https://wotlk.evowow.com/?currencies
 
 ***
 
@@ -237,7 +253,23 @@ item payload > `i`:`bagSlotNum(which bag item is in)`:`containerSlotId (which sl
 
 ***
 
-`QUERY_TYPE.CURRENCY` `c` WIP
+`QUERY_TYPE.CURRENCY` `c` 
+
+*Response Subtypes*
+
+- Money `g`
+
+example > `q:p:001:g:721:56:82`
+
+payload > `subtype g/c`:`gold amount`:`silver amount`:`copper amount`
+
+Other currencies `c`
+
+example > `q:p:001:c:43308:100`
+
+payload > `subtype g/c`:`currency itemId`:`currency amount`
+
+*43308* is itemId of Honor https://wotlk.evowow.com/?currencies
 
 ***
 
