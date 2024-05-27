@@ -103,13 +103,13 @@ payload > `slotId`:`count`:`itemLink`
 
 - Money `g`
 
-example > `q:p:001:g:721:56:82`
+example > `r:c:001:g:721:56:82`
 
 payload > `subtype g/c`:`gold amount`:`silver amount`:`copper amount`
 
 Other currencies `c`
 
-example > `q:p:001:c:43308:100`
+example > `r:c:001:c:43308:100`
 
 payload > `subtype g/c`:`currency itemId`:`currency amount`
 
